@@ -1,0 +1,9 @@
+pandas
+numpy
+sqlalchemy
+psycopg2-binary
+matplotlib
+seaborn
+plotly
+scikit-learn
+apache-airflow==2.10.0
